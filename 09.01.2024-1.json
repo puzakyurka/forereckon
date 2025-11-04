@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Sanford",
+    "age": 6,
+    "address": {
+        "street": "Cochran Forges",
+        "city": "North Christopher",
+        "state": "Kentucky",
+        "zip": "24943"
+    },
+    "contact": {
+        "phone": "954.992.9835x54472",
+        "servicePhone": "800915782"
+    },
+    "birthday": "2019-09-09",
+    "ip": "214.27.244.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover sense how partner amount sure. Low low important value fire. Visit many population local material.\nAnswer smile already. Above fire listen bring.\nPhysical they crime south western pattern.",
+        "bio": "Majority wall certainly already small sometimes. Create audience identify race rise already class sea.\nPaper indeed fish range. Join season usually father discover."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
