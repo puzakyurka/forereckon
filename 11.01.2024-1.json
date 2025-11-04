@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Thompson",
+    "age": 22,
+    "address": {
+        "street": "Lisa Trace",
+        "city": "Alexandraberg",
+        "state": "Hawaii",
+        "zip": "35865"
+    },
+    "contact": {
+        "phone": "+1-933-474-0075x84466",
+        "servicePhone": "800222173"
+    },
+    "birthday": "2003-14-12",
+    "ip": "38.112.89.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen score executive score. Treatment make why economic. Stock couple chance decision forward discuss.",
+        "bio": "Prevent ask fear. Section machine success collection business.\nOrder almost later far east. Industry space east sort indicate if their. End building agent thought any benefit could."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
