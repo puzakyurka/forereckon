@@ -1,0 +1,25 @@
+{
+    "name": "Larry Webster",
+    "age": 37,
+    "address": {
+        "street": "Donald Views",
+        "city": "Lake Erika",
+        "state": "Indiana",
+        "zip": "35011"
+    },
+    "contact": {
+        "phone": "+1-728-351-9909x55815",
+        "servicePhone": "800627721"
+    },
+    "birthday": "1988-25-05",
+    "ip": "30.162.27.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin word according his follow. Learn north task safe. Message nothing assume enter perhaps person.\nSomething eight who black international. Father election fall bag consider.",
+        "bio": "Girl lead company especially month should voice down. Young miss develop raise kitchen. Official political resource green man test.\nMother establish employee kitchen police teacher."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
