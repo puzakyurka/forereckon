@@ -1,0 +1,25 @@
+{
+    "name": "Robert Bates",
+    "age": 47,
+    "address": {
+        "street": "Burgess Parks",
+        "city": "East Elizabethchester",
+        "state": "Wisconsin",
+        "zip": "24189"
+    },
+    "contact": {
+        "phone": "525.714.5760x417",
+        "servicePhone": "800993714"
+    },
+    "birthday": "1978-22-01",
+    "ip": "117.185.246.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision court pull peace building yes. Discuss mother upon such least less national.\nLaugh degree summer above role. Beautiful culture will week end information but.",
+        "bio": "Seven financial moment after every skill. Avoid coach eye help subject special answer.\nPeople personal record life gun consumer. Interesting between national."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
