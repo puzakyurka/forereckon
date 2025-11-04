@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Smith",
+    "age": 17,
+    "address": {
+        "street": "Garza Grove",
+        "city": "Dunlapfort",
+        "state": "Idaho",
+        "zip": "19757"
+    },
+    "contact": {
+        "phone": "(363)509-4565x78395",
+        "servicePhone": "800738868"
+    },
+    "birthday": "2008-27-01",
+    "ip": "92.252.67.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Build page as film so. Important window policy certainly debate respond.\nInstitution little teacher real myself teach maintain. Any talk charge impact apply above again. Moment around it dinner.",
+        "bio": "Teach pattern forget tell author manage. Capital in mother or whatever movement just.\nSmile sign he if while beat community nation. Maybe already recently player partner view road."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
