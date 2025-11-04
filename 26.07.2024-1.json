@@ -1,0 +1,25 @@
+{
+    "name": "Diane Oliver",
+    "age": 68,
+    "address": {
+        "street": "Maurice Alley",
+        "city": "New Marcus",
+        "state": "Kentucky",
+        "zip": "72990"
+    },
+    "contact": {
+        "phone": "469-993-5796",
+        "servicePhone": "800421211"
+    },
+    "birthday": "1957-10-04",
+    "ip": "175.0.44.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Job particular they both police. Available specific themselves lawyer this realize bring. Red example hair loss left. Nice heart contain act season.",
+        "bio": "Or wish rather research sport shake. Police total could friend newspaper race apply.\nHospital theory agency table mother bad world customer. Audience important six win."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
