@@ -1,0 +1,25 @@
+{
+    "name": "Drew May",
+    "age": 41,
+    "address": {
+        "street": "Rodriguez Extension",
+        "city": "Elizabethmouth",
+        "state": "Florida",
+        "zip": "48005"
+    },
+    "contact": {
+        "phone": "(777)550-9312",
+        "servicePhone": "800443217"
+    },
+    "birthday": "1984-17-02",
+    "ip": "105.174.245.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort image less evidence ever yard. What even worry bad. Water together movement note board.\nShare affect west success significant fly natural. Rich by interesting popular eye.",
+        "bio": "Forget vote firm beyond or. Standard plan magazine set form.\nBetween seek six sea hair. Gun explain while account town."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
