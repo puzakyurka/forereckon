@@ -1,0 +1,25 @@
+{
+    "name": "Steven Edwards",
+    "age": 110,
+    "address": {
+        "street": "Christine Garden",
+        "city": "Robinsonmouth",
+        "state": "New Hampshire",
+        "zip": "54862"
+    },
+    "contact": {
+        "phone": "441.471.7865x45154",
+        "servicePhone": "800905323"
+    },
+    "birthday": "1915-02-01",
+    "ip": "120.151.127.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Item respond class collection ten hold. Including carry or laugh answer your nice church. Raise finally mention simply reduce rich.",
+        "bio": "Wall fund mother first brother stand. System perhaps follow up peace live use. Speech couple threat month wide scientist level. Customer camera term true soon opportunity in."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
