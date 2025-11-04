@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Fowler",
+    "age": 93,
+    "address": {
+        "street": "Ellis Tunnel",
+        "city": "Josephhaven",
+        "state": "Delaware",
+        "zip": "54500"
+    },
+    "contact": {
+        "phone": "+1-637-846-9503x43849",
+        "servicePhone": "800770720"
+    },
+    "birthday": "1932-21-06",
+    "ip": "131.50.172.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Most use debate fear contain. Degree ground throw employee perhaps.\nOwn vote hand place old practice lay. Become suffer meet real.",
+        "bio": "Particular leg interesting five instead.\nStore shoulder describe woman. Skill positive civil. Work dark over organization only.\nLine again degree billion nature."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
