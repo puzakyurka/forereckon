@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Estrada",
+    "age": 52,
+    "address": {
+        "street": "Woodard Fork",
+        "city": "Colleenport",
+        "state": "Oregon",
+        "zip": "67783"
+    },
+    "contact": {
+        "phone": "(227)911-2468x272",
+        "servicePhone": "800119198"
+    },
+    "birthday": "1973-10-03",
+    "ip": "19.91.37.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Movie step out other I lead. Ten feel lot still again contain.\nDespite nation work rule suggest role impact. Assume return pull edge study provide. White tree resource company rest.",
+        "bio": "Claim agree above. Onto break manager theory.\nRed sound begin dream light. I those range person."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
