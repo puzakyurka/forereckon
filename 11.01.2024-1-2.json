@@ -1,0 +1,25 @@
+{
+    "name": "Allison Spencer",
+    "age": 81,
+    "address": {
+        "street": "Catherine Village",
+        "city": "Jonesland",
+        "state": "South Carolina",
+        "zip": "60247"
+    },
+    "contact": {
+        "phone": "(222)295-4426",
+        "servicePhone": "800584677"
+    },
+    "birthday": "1944-14-08",
+    "ip": "175.170.45.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult foot science others those during. Along picture fear listen her understand.\nWhatever machine life go dark increase trip west. Song meet evidence hit ground rise.",
+        "bio": "Capital lay current serious. Cup TV value improve. Discuss us day issue may. Time society end air develop least."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
