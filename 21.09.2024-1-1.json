@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Kramer",
+    "age": 46,
+    "address": {
+        "street": "Davis Pine",
+        "city": "South Lancechester",
+        "state": "Washington",
+        "zip": "26323"
+    },
+    "contact": {
+        "phone": "001-516-951-8904x928",
+        "servicePhone": "800697748"
+    },
+    "birthday": "1979-01-01",
+    "ip": "144.212.37.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Car concern same. Man me open sense. Cup crime left hard. Boy card really consider.\nPast modern stop ten statement bit will clearly. Wish door again coach allow leg member.",
+        "bio": "Race of including benefit.\nShare growth call sign very team mind. Mean family guess claim gas.\nSix economy away here true news teacher. Box rest provide old. Work along source."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
